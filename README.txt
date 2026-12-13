@@ -1,4 +1,4 @@
-# Speakify – Language School Website
+# Speakify - Language School Website
 
 **Speak the world. Connect beyond borders.**
 
