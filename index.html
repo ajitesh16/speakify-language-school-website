@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Speakify — a language studio for curious people, everywhere.">
+  <title>Speakify - Speak the world</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#home" aria-label="Speakify home">
+      <span class="brand-mark">
+        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <ellipse cx="32" cy="32" rx="13" ry="16"
+            fill="none" stroke="white" stroke-width="5.5"/>
+          <path d="M17 47 L47 17"
+            fill="none" stroke="white" stroke-width="6"
+            stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span>Speakify</span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#courses">Our courses</a>
+      <a href="#method">Why Speakify</a>
+      <a href="#enquiry">Placement enquiry</a>
+      <a class="nav-cta" href="#enquiry">Find your level <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero section-pad" id="home">
+
+      <div class="hero-copy">
+        <p class="eyebrow"><i></i>The language studio for everywhere</p>
+
+        <h1>New language.<br>New<br>perspective.</h1>
+
+        <p class="lead">
+          Speakify gives ambitious people the confidence to move through the world with more curiosity, clarity and connection.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button dark" href="#courses">Explore courses <span>↗</span></a>
+          <a class="text-link" href="#enquiry">Find your starting level <span>↗</span></a>
+        </div>
+
+        <div class="social-proof">
+          <div class="avatars">
+            <span>AR</span>
+            <span>MK</span>
+            <span>ZS</span>
+            <b>+</b>
+          </div>
+          <div>
+            <strong>18,000+ curious minds</strong>
+            <small>learning across 42 countries</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- AUTOMATIC HERO IMAGE SLIDESHOW -->
+      <figure class="hero-image">
+        <div class="hero-slideshow">
+
+          <!-- SLIDE 1: Original classroom image -->
+          <img
+            src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=1400&q=85"
+            alt="Students learning together in a classroom"
+            class="is-active"
+          >
+
+          <!-- SLIDE 2: Collaborative student learning -->
+          <img
+            src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1400&q=85"
+            alt="Students studying and learning together"
+          >
+
+          <!-- SLIDE 3: Group study and collaboration -->
+          <img
+            src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1400&q=85"
+            alt="Students collaborating in a modern learning environment"
+          >
+
+        </div>
+      </figure>
+
+    </section>
+
+    <!-- MANIFESTO SECTION -->
+    <section class="manifesto section-pad">
+      <p class="eyebrow">A different kind of academy</p>
+
+      <h2>Language is not a<br>subject.<br><em>It is a way in.</em></h2>
+
+      <p class="manifesto-note">
+        From first hello to fluent exchange, we build the small daily rituals that make a new language feel like yours.
+      </p>
+    </section>
+
+    <!-- COURSES SECTION -->
+    <section class="courses section-pad" id="courses">
+
+      <div class="section-heading">
+        <p class="eyebrow">The curriculum / 06 paths</p>
+
+        <div class="heading-row">
+          <h2>Pick a direction.<br><em>Make it yours.</em></h2>
+          <p>Each course is a living route through language, culture and the confidence to show up.</p>
+        </div>
+      </div>
+
+      <div class="course-grid" id="courseGrid">
+
+        <article class="course-card" data-course="English">
+          <div class="course-photo">
+            <img src="https://images.unsplash.com/photo-1540995378012-96f8720abce1?auto=format&fit=crop&w=1200&q=85" alt="Tower Bridge in London, England">
+            <span class="course-number">01</span>
+            <span class="course-code">EN</span>
+            <button class="course-arrow" aria-label="Enquire about English">↗<span>Enquire</span></button>
+          </div>
+          <div class="course-title"><h3>English</h3><span>From ₹4,999</span></div>
+          <p class="course-meta">Global / Business</p>
+          <p class="course-desc">Build confident fluency for work, travel and everywhere in between.</p>
+          <div class="course-foot"><span>◷ &nbsp;8–12 weeks</span><button class="view-path">View path <b>›</b></button></div>
+        </article>
+
+        <article class="course-card" data-course="French">
+          <div class="course-photo">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1000&q=85" alt="Eiffel Tower in Paris">
+            <span class="course-number">02</span>
+            <span class="course-code">FR</span>
+            <button class="course-arrow yellow" aria-label="Enquire about French">↗<span>Enquire</span></button>
+          </div>
+          <div class="course-title"><h3>French</h3><span>From ₹5,999</span></div>
+          <p class="course-meta">Europe / Culture</p>
+          <p class="course-desc">Find your rhythm in French through conversation, pronunciation and culture.</p>
+          <div class="course-foot"><span>◷ &nbsp;8–12 weeks</span><button class="view-path">View path <b>›</b></button></div>
+        </article>
+
+        <article class="course-card" data-course="German">
+          <div class="course-photo">
+            <img src="https://images.unsplash.com/photo-1570862687812-8b841fad0733?auto=format&fit=crop&w=1200&q=85" alt="Brandenburg Gate in Berlin, Germany">
+            <span class="course-number">03</span>
+            <span class="course-code">DE</span>
+            <button class="course-arrow pale" aria-label="Enquire about German">↗<span>Enquire</span></button>
+          </div>
+          <div class="course-title"><h3>German</h3><span>From ₹6,499</span></div>
+          <p class="course-meta">Europe / Career</p>
+          <p class="course-desc">Learn precise, expressive German that opens doors across Europe.</p>
+          <div class="course-foot"><span>◷ &nbsp;10–14 weeks</span><button class="view-path">View path <b>›</b></button></div>
+        </article>
+
+        <article class="course-card" data-course="Spanish">
+          <div class="course-photo">
+            <img src="https://images.unsplash.com/photo-1539037116277-4db20889f2d4?auto=format&fit=crop&w=1000&q=85" alt="Madrid city architecture">
+            <span class="course-number">04</span>
+            <span class="course-code">ES</span>
+            <button class="course-arrow" aria-label="Enquire about Spanish">↗<span>Enquire</span></button>
+          </div>
+          <div class="course-title"><h3>Spanish</h3><span>From ₹5,499</span></div>
+          <p class="course-meta">Americas / Travel</p>
+          <p class="course-desc">Speak with warmth and confidence across more than twenty countries.</p>
+          <div class="course-foot"><span>◷ &nbsp;8–12 weeks</span><button class="view-path">View path <b>›</b></button></div>
+        </article>
+
+        <article class="course-card" data-course="Japanese">
+          <div class="course-photo">
+            <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1000&q=85" alt="Traditional Japanese street">
+            <span class="course-number">05</span>
+            <span class="course-code">JP</span>
+            <button class="course-arrow pink" aria-label="Enquire about Japanese">↗<span>Enquire</span></button>
+          </div>
+          <div class="course-title"><h3>Japanese</h3><span>From ₹6,999</span></div>
+          <p class="course-meta">Asia / Culture</p>
+          <p class="course-desc">Explore a new script, thoughtful expressions and everyday Japanese life.</p>
+          <div class="course-foot"><span>◷ &nbsp;12–16 weeks</span><button class="view-path">View path <b>›</b></button></div>
+        </article>
+
+        <article class="course-card" data-course="Mandarin">
+          <div class="course-photo">
+            <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=1000&q=85" alt="Traditional Chinese architecture">
+            <span class="course-number">06</span>
+            <span class="course-code">ZH</span>
+            <button class="course-arrow orange" aria-label="Enquire about Mandarin">↗<span>Enquire</span></button>
+          </div>
+          <div class="course-title"><h3>Mandarin</h3><span>From ₹6,499</span></div>
+          <p class="course-meta">Asia / Business</p>
+          <p class="course-desc">Build a strong foundation in tones, characters and real-world exchange.</p>
+          <div class="course-foot"><span>◷ &nbsp;12–16 weeks</span><button class="view-path">View path <b>›</b></button></div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- METHOD SECTION -->
+    <section class="method section-pad" id="method">
+      <p class="eyebrow">The Speakify method</p>
+
+      <div class="heading-row">
+        <h2>Less memorising.<br><em>More becoming.</em></h2>
+        <p>We create the conditions for real progress: great teachers, useful friction and a room full of people who want to go further.</p>
+      </div>
+
+      <div class="method-grid">
+        <article class="method-card">
+          <div class="method-top"><span>01</span><b>ϟ</b></div>
+          <h3>Practice before<br>perfection</h3>
+          <p>Every class is a studio for speaking, not a lecture to sit through.</p>
+          <span class="plus">+</span>
+        </article>
+
+        <article class="method-card">
+          <div class="method-top"><span>02</span><b>✧</b></div>
+          <h3>People who<br>have lived it</h3>
+          <p>Our instructors bring local nuance, lived culture and generous feedback.</p>
+          <span class="plus">+</span>
+        </article>
+
+        <article class="method-card featured">
+          <div class="method-top"><span>03</span><b>◎</b></div>
+          <h3>A pace that<br>belongs to you</h3>
+          <p>A learning path shaped around your ambition, schedule and starting point.</p>
+          <span class="plus">+</span>
+        </article>
+
+        <article class="method-card light">
+          <div class="method-top"><span>04</span><b>▷</b></div>
+          <h3>A world in the<br>room</h3>
+          <p>Small groups connect you to curious people from every direction.</p>
+          <span class="plus">+</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker" aria-label="Speakify motto">
+      <div class="ticker-track">
+
+        <div class="ticker-group">
+          <span>Learn out loud</span><b>✳</b>
+          <span>Cross every border</span><b>✳</b>
+          <span>Stay curious</span><b>✳</b>
+        </div>
+
+        <div class="ticker-group" aria-hidden="true">
+          <span>Learn out loud</span><b>✳</b>
+          <span>Cross every border</span><b>✳</b>
+          <span>Stay curious</span><b>✳</b>
+        </div>
+
+        <div class="ticker-group" aria-hidden="true">
+          <span>Learn out loud</span><b>✳</b>
+          <span>Cross every border</span><b>✳</b>
+          <span>Stay curious</span><b>✳</b>
+        </div>
+
+        <div class="ticker-group" aria-hidden="true">
+          <span>Learn out loud</span><b>✳</b>
+          <span>Cross every border</span><b>✳</b>
+          <span>Stay curious</span><b>✳</b>
+        </div>
+
+        <div class="ticker-group" aria-hidden="true">
+          <span>Learn out loud</span><b>✳</b>
+          <span>Cross every border</span><b>✳</b>
+          <span>Stay curious</span><b>✳</b>
+        </div>
+
+        <div class="ticker-group" aria-hidden="true">
+          <span>Learn out loud</span><b>✳</b>
+          <span>Cross every border</span><b>✳</b>
+          <span>Stay curious</span><b>✳</b>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ENQUIRY SECTION -->
+    <section class="enquiry section-pad" id="enquiry">
+
+      <div class="enquiry-copy">
+        <p class="eyebrow">Your next chapter</p>
+        <h2>Let’s plan your<br><em>learning journey.</em></h2>
+        <p class="lead">Tell us where you want to go. We’ll help you find the language, pace and people to get there.</p>
+
+        <div class="contact-links">
+          <a href="mailto:hello@speakify.world">hello@speakify.world ↗</a>
+          <a href="tel:+911234567890">+91 12345 67890 ↗</a>
+        </div>
+
+        <p class="address">Fort, Mumbai / Mon-Sat, 09:00-19:00</p>
+
+        <div class="social-links" aria-label="Social media">
+
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+              <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+              <circle cx="17.6" cy="6.7" r="1.1" fill="currentColor"/>
+            </svg>
+          </a>
+
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="5" cy="5" r="2" fill="currentColor"/>
+              <rect x="3" y="9" width="4" height="12" rx="0.5" fill="currentColor"/>
+              <path d="M11 9h4v1.7c.7-1.2 2-2 4-2
+                       3.4 0 4 2.2 4 5.1V21h-4v-6.4
+                       c0-1.5-.2-2.5-1.7-2.5
+                       -1.6 0-2.3 1.1-2.3 2.5V21h-4z"
+                    fill="currentColor"/>
+            </svg>
+          </a>
+
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="none" stroke="currentColor" stroke-width="1.8" d="M21 7.2a2.6 2.6 0 0 0-1.8-1.85C17.6 4.9 12 4.9 12 4.9s-5.6 0-7.2.45A2.6 2.6 0 0 0 3 7.2 27 27 0 0 0 2.6 12 27 27 0 0 0 3 16.8a2.6 2.6 0 0 0 1.8 1.85c1.6.45 7.2.45 7.2.45s5.6 0 7.2-.45a2.6 2.6 0 0 0 1.8-1.85 27 27 0 0 0 .4-4.8 27 27 0 0 0-.4-4.8Z"/>
+              <path fill="currentColor" d="m10 15.4 5.2-3.4L10 8.6v6.8Z"/>
+            </svg>
+          </a>
+
+        </div>
+      </div>
+
+      <!-- ENQUIRY FORM -->
+      <form class="enquiry-form" id="enquiryForm">
+
+        <div class="form-head">
+          <span>Placement enquiry</span>
+          <span>We reply within 24h</span>
+        </div>
+
+        <div class="form-grid">
+
+          <label>Full name <span class="required">*</span>
+            <input name="name" placeholder="Your name" required>
+          </label>
+
+          <label>Email address <span class="required">*</span>
+            <input name="email" type="email" placeholder="you@email.com" required>
+          </label>
+
+          <label>Phone number <span class="required">*</span>
+            <input
+              name="phone"
+              type="tel"
+              inputmode="tel"
+              autocomplete="tel"
+              placeholder="+91 98765 43210"
+              pattern="(?:\\+91[\\s-]?)?[6-9][0-9]{4}[\\s-]?[0-9]{5}"
+              title="Enter a valid 10-digit Indian mobile number, optionally with +91. Example: +91 98765 43210."
+              required
+            >
+          </label>
+
+          <label>Preferred language <span class="required">*</span>
+            <select name="language" required>
+              <option value="">Select one</option>
+              <option>English</option>
+              <option>French</option>
+              <option>German</option>
+              <option>Spanish</option>
+              <option>Japanese</option>
+              <option>Mandarin</option>
+            </select>
+          </label>
+
+          <label>Current level <span class="required">*</span>
+            <select name="level" required>
+              <option value="">Select one</option>
+              <option>Beginner</option>
+              <option>Elementary</option>
+              <option>Intermediate</option>
+              <option>Advanced</option>
+              <option>Not sure yet</option>
+            </select>
+          </label>
+
+          <label>Learning mode <span class="required">*</span>
+            <select name="mode" required>
+              <option value="">Select one</option>
+              <option>In-person</option>
+              <option>Online</option>
+              <option>Hybrid</option>
+            </select>
+          </label>
+
+          <label>Preferred package (optional)
+            <select name="package">
+              <option value="">Select one</option>
+              <option>Essential</option>
+              <option>Immersive</option>
+              <option>Private Studio</option>
+            </select>
+          </label>
+
+          <label>Your learning goal (optional)
+            <input name="goal" placeholder="What would you love to do?">
+          </label>
+
+        </div>
+
+        <label class="consent">
+  <input type="checkbox" required>
+  I agree to be contacted by Speakify about my enquiry.
+  <span class="required">*</span>
+</label>
+
+        <button class="button orange-button" type="submit">
+          Find my starting point <span>↗</span>
+        </button>
+
+        <p class="form-message" id="formMessage" role="status"></p>
+
+      </form>
+    </section>
+
+    <!-- WORLD / ROTATING EARTH SECTION -->
+    <section class="world section-pad">
+
+      <div class="world-copy">
+        <p class="eyebrow">The world is the classroom</p>
+        <h2>Take your words<br><em>with you.</em></h2>
+        <p>Six greetings. Infinite ways to meet the world.</p>
+      </div>
+
+      <div class="globe-wrap">
+
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <div class="globe" aria-label="Earth">
+
+          <div class="earth-surface" aria-hidden="true"></div>
+
+          <div class="language-orbit" aria-label="Greetings in six languages">
+            <div class="language-label"><span>HELLO</span></div>
+            <div class="language-label"><span>BONJOUR</span></div>
+            <div class="language-label"><span>HALLO</span></div>
+            <div class="language-label"><span>HOLA</span></div>
+            <div class="language-label"><span>こんにちは</span></div>
+            <div class="language-label"><span>你好</span></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+
+    <div class="footer-main">
+
+      <div class="footer-brand">
+        <a class="brand inverse" href="#home">
+          <span class="brand-mark">
+            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <ellipse cx="32" cy="32" rx="13" ry="16"
+                fill="none" stroke="white" stroke-width="5.5"/>
+              <path d="M17 47 L47 17"
+                fill="none" stroke="white" stroke-width="6"
+                stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span>Speakify</span>
+        </a>
+        <h2>Speak the world.<br>Connect beyond borders.</h2>
+        <p>A premium language studio for<br>curious people, everywhere.</p>
+      </div>
+
+      <div>
+        <p class="footer-label">Explore</p>
+        <a href="#home">Home</a>
+        <a href="#courses">Our courses</a>
+        <a href="#method">Why Speakify</a>
+        <a href="#enquiry">Placement enquiry</a>
+      </div>
+
+      <div>
+        <p class="footer-label">Languages</p>
+        <a href="#courses" data-footer-course="English">English</a>
+        <a href="#courses" data-footer-course="French">French</a>
+        <a href="#courses" data-footer-course="German">German</a>
+        <a href="#courses" data-footer-course="Spanish">Spanish</a>
+        <a href="#courses" data-footer-course="Japanese">Japanese</a>
+        <a href="#courses" data-footer-course="Mandarin">Mandarin</a>
+      </div>
+
+      <div>
+        <p class="footer-label">Find us</p>
+        <p>17, Fort House<br>Mumbai 400 001<br>India</p>
+        <a href="mailto:hello@speakify.world">hello@speakify.world</a>
+        <a href="tel:+911234567890">+91 12345 67890</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Speakify Language Academy.</span>
+      <span>Fictional educational website prototype.</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+
+  </footer>
+
+  <!-- COURSE PACKAGE MODAL -->
+  <dialog class="course-modal" id="courseModal">
+
+    <button class="modal-close" aria-label="Close">×</button>
+
+    <p class="eyebrow" id="modalEyebrow">Your language path</p>
+    <h2 id="modalTitle">French</h2>
+
+    <p class="modal-intro">
+      Choose a learning format that fits your goals. Every path includes guided practice, feedback and real-world conversation.
+    </p>
+
+    <div class="package-grid">
+
+      <article>
+        <span>01 / START HERE</span>
+        <h3>Essential</h3>
+        <p>Build a strong foundation with structured small-group lessons.</p>
+        <strong id="priceEssential">₹5,999</strong>
+        <small>8 weeks · 2 classes/week</small>
+        <button data-package="Essential">Choose package ↗</button>
+      </article>
+
+      <article class="package-featured">
+        <span>02 / GO FURTHER</span>
+        <h3>Immersive</h3>
+        <p>More conversation time, cultural sessions and guided assignments.</p>
+        <strong id="priceImmersive">₹8,999</strong>
+        <small>12 weeks · 3 classes/week</small>
+        <button data-package="Immersive">Choose package ↗</button>
+      </article>
+
+      <article>
+        <span>03 / YOUR PACE</span>
+        <h3>Private Studio</h3>
+        <p>Personalised one-to-one learning built around your schedule.</p>
+        <strong id="pricePrivate">₹14,999</strong>
+        <small>8 weeks · private sessions</small>
+        <button data-package="Private Studio">Choose package ↗</button>
+      </article>
+
+    </div>
+  </dialog>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>
